@@ -1,0 +1,13 @@
+/*external css*/
+/*classselector*/
+input{
+    width: 100%;
+}
+
+.form-group{
+
+    width: 100%;
+}
+#reg form{
+    background-color: aliceblue;
+}

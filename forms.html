@@ -1,0 +1,94 @@
+<doctype.html>
+    <html>
+
+    <head>
+        <meta charset = "utf-8">
+        <title>HTML Forms 101</title>
+        <link rel="stylesheet" href="css/style.css">
+    </head>
+    <body>
+        <section id="simplefrom">
+            <h2>Simple Form</h2>
+            <!--form-receiving user input-->
+            <form>
+                <!--input type -->
+                <input type="text" name="username">
+                <!--text area-->
+                <textarea name="opinion">
+                </textarea>
+                <!--Submit input(button)-->
+                <input type="submit" value="Submit Form"
+            </form>
+         </section>
+         <section id="registration">
+            <h2>registration form</h2>
+            <form id="reg-form" name="reg-form"
+            method="get" action="post.php">
+            <div class="from-group">
+                <label id="fname">First Name</label>
+                <input type="text" name="fname" id="fname">
+            </div
+            <div class="from-group">
+                <label id="fname">Last Name</label>
+                <input type="text" name="fname" id="fname">
+            </div>
+            <div class="from-group">
+                <label id="fname">Email</label>
+                <input type="email" name="Email" id="Email">
+            </div>
+            <div class="from-group">
+                <label id="fname">National Id </label>
+                <input type="number" name="National Id " id="National Id ">
+            </div>
+            <div class="from-group">
+                <label id="fname">Gender </label>
+                <input type="radio" name="Gender" value="0">
+                <br>
+                <input type="radio" name="Gender" value="1">
+            </div>
+            <div class="from-group">
+                <label id="fname">Age</label>
+                <input type="radio" name="Age" value="0">Under 18
+                <br>
+                <input type="radio" name="Age" value="1"> 18 and above
+            </div>
+            <div class="from-group">
+                <label id="fname">Participant type </label>
+                <input type="radio" name="Participant type" value="0">Spectator
+                <br>
+                <input type="radio" name="Participant type" value="1">Racer
+            </div>
+            <div class="from-group">
+                <label id="fname">Post race snacks </label>
+                <input type="checkbox" name="snacks[]" value="watermelon">watermelon
+                <br>
+                <input type="radio" name="snacks[]" value="banana">banana
+            </div>
+            <div class = "form-group">
+
+                <label id = "university" > University </label>
+                <select id = "university" name = "university">
+
+                    <option value = "" > -- please select --</option>
+                    <option value = "su" > Strathmore University </option>
+                    <option value = "uon" > University of Nairobi </option>
+                    <option value = "jkuat" > Jomo Kenyatta University of Agriculture and Technology </option>
+                    <option value = "ku" > Kenyatta University </option>
+
+                </select>
+
+            </div>
+            <div class="form-group">
+            <input type="submit"name="submit" value="Submit">
+            <input type="reset" name="reset" value="Clear">
+        </div>
+            
+            
+
+        </form>
+
+         </section>
+
+    </body>
+    </html>
+</doctype.html>
