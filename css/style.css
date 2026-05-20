@@ -250,7 +250,6 @@ main ol li::marker{
    color: var(--col-coral);
 }
 
-
 img{
    max-width: 100%; /*parent*/
    border-radius: 10px;
@@ -266,4 +265,15 @@ footer p{
 
 hr{
    border: 1px solid var(--col-cyan);
+}
+
+/*characters grid */
+.characters-grid{
+   display: grid;
+   grid-template-columns: 1fr 1fr;
+   gap: 10px;
+}
+
+article h4{
+   border-bottom: 2px solid var(--col-coral);
 }
