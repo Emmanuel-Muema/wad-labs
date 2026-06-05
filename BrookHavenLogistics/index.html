@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Brookhaven Logistics</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Brookhaven Logistics</h1>
+    <p>Student-based transportation from home to school, stress-free.</p>
+    <img src="images/bus-header.jpg" alt="School bus" class="hero-img">
+  </header>
+
+  <section id="about">
+    <h2>About Us</h2>
+    <p>Brookhaven Logistics is dedicated to providing safe, reliable, and affordable student transport. 
+       Our mission is to eliminate the stress of commuting by offering direct routes from home to school.</p>
+    <img src="images/students.jpg" alt="Happy students boarding bus" class="section-img">
+  </section>
+
+  <section id="services">
+    <h2>Our Services</h2>
+    <ul>
+      <li>Direct home-to-school transport</li>
+      <li>Safe and comfortable buses</li>
+      <li>Affordable subscription packages</li>
+      <li>Friendly and professional drivers</li>
+    </ul>
+    <img src="images/bus-service.jpg" alt="Brookhaven bus service" class="section-img">
+  </section>
+
+  <section id="gallery">
+    <h2>Gallery</h2>
+    <div class="gallery">
+      <img src="images/bus1.jpg" alt="Bus on the road">
+      <img src="images/bus2.jpg" alt="Students inside bus">
+      <img src="images/bus3.jpg" alt="Driver greeting students">
+    </div>
+  </section>
+
+  <section id="contact">
+    <h2>Contact Us</h2>
+    <form id="contactForm">
+      <input type="text" name="name" placeholder="Your Name" required>
+      <input type="email" name="email" placeholder="Your Email" required>
+      <textarea name="message" placeholder="Your Message" required></textarea>
+      <button type="submit">Send</button>
+    </form>
+    <p id="responseMessage"></p>
+  </section>
+
+  <footer>
+    <p>&copy; 2026 Brookhaven Logistics. All rights reserved.</p>
+  </footer>
+
+  <script>
+    document.getElementById('contactForm').addEventListener('submit', function(e) {
+      e.preventDefault();
+
+      const name = this.name.value;
+      document.getElementById('responseMessage').textContent =
+        "Thank you for reaching out to Brookhaven Logistics, " + name + "! We'll get back to you soon.";
+
+      this.reset();
+    });
+  </script>
+</body>
+</html>
